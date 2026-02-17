@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  
+  <title>Frontend Mentor | Tip calculator app</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <!-- <style>
+    .attribution { font-size: 11px; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+  </style> -->
+    <link rel="stylesheet" href="style.css">
+     <script src="app.js" defer></script>
+</head>
+<body>
+
+  <!-- Logo -->
+  <h1 class="logo">
+    SPLI<br> TTER
+  </h1>
+
+  <!-- Calculator Card -->
+  <main class="calculator">
+ <div class="inputs">
+    <!-- Bill -->
+    <div class="field">
+      <label>Bill</label>
+      <div class="input-box">
+        <span>$</span>
+        <input type="number" placeholder="0" />
+      </div>
+    </div>
+
+    <!-- Tip Selection -->
+    <div class="field">
+      <label>Select Tip %</label>
+
+      <div class="tip-grid">
+        <button>5%</button>
+        <button>10%</button>
+        <button class="active">15%</button>
+        <button>25%</button>
+        <button>50%</button>
+        <input type="number" placeholder="Custom" />
+      </div>
+    </div>
+
+    <!-- People -->
+    <div class="people-label">
+      <label>Number of People
+        <span class="error-text">Can’t be zero</span>
+      </label>
+      <div class="input-box">
+        <span>👤</span>
+        <input type="number" placeholder="0" />
+      </div>
+    </div>
+</div>
+    <!-- Result Card -->
+    <section class="result">
+      <div class="reanalysis">
+      <div class="row">
+        <div>
+          <p>Tip Amount</p>
+          <span>/ person</span>
+        </div>
+        <h2>$4.27</h2>
+      </div>
+
+      <div class="row">
+        <div>
+          <p>Total</p>
+          <span>/ person</span>
+        </div>
+        <h2>$32.79</h2>
+      </div>
+    </div>
+      <button class="reset">RESET</button>
+    </section>
+
+  </main>
+</body>
+</html>
